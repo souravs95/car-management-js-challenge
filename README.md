@@ -3,9 +3,13 @@ A Full stack Car management app showing details of all cars
 
 Steps to Run FE Code 
 
-1. npm install
-2. npm start
+cd frontend
+npm install
+npm start
 
 Steps to Run BE Code 
 
-1. npm start
+cd backend 
+npm install
+PORT = 5000 
+npm start
