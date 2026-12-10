@@ -1,0 +1,9 @@
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  gap: 15px;
+  color: #174d38;
+}

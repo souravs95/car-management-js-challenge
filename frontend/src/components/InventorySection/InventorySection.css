@@ -1,0 +1,18 @@
+.inventory-section {
+  flex: 1;
+  width: 100%;
+  padding: 28px;
+  background-color: #fff8dc;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 40px;
+  color: #63736a;
+}
+
+@media (max-width: 600px) {
+  .inventory-section {
+    padding: 16px;
+  }
+}

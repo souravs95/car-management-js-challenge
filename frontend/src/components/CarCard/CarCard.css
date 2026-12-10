@@ -1,0 +1,49 @@
+.car-card {
+  width: 280px;
+  height: 280px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #dce5df;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .car-card {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+
+.car-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #263b2e;
+  margin-bottom: 12px;
+}
+
+.car-make {
+  font-size: 13px;
+  color: #63736a;
+  margin-bottom: 12px;
+}
+
+.car-price {
+  font-size: 17px;
+  font-weight: 700;
+  color: #17613d;
+  margin-bottom: 14px;
+}
+
+.car-meta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-top: 10px;
+  border-top: 1px solid #e8eee9;
+  font-size: 11px;
+  color: #77847b;
+}
